@@ -1,0 +1,6 @@
+.gocache
+.env
+.envrc
+/.testdb
+.DS_Store
+.gopath
